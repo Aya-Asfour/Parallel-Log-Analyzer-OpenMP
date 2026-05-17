@@ -1,0 +1,7 @@
+﻿  main.cpp
+C:\Users\DELL\Desktop\parallel_Project\parallel_Project\main.cpp(35,25): warning C4244: 'initializing': conversion from '_Rep' to 'double', possible loss of data
+C:\Users\DELL\Desktop\parallel_Project\parallel_Project\main.cpp(35,25): warning C4244:         with
+C:\Users\DELL\Desktop\parallel_Project\parallel_Project\main.cpp(35,25): warning C4244:         [
+C:\Users\DELL\Desktop\parallel_Project\parallel_Project\main.cpp(35,25): warning C4244:             _Rep=__int64
+C:\Users\DELL\Desktop\parallel_Project\parallel_Project\main.cpp(35,25): warning C4244:         ]
+  parallel_Project.vcxproj -> C:\Users\DELL\Desktop\parallel_Project\x64\Debug\parallel_Project.exe
